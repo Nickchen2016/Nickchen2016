@@ -8,7 +8,6 @@
 <!-- YOUTUBE:START -->
 - [Stock Portfolio API](https://www.youtube.com/watch?v=wiO7sE1YfUU)
 - [Let's Shop!](https://www.youtube.com/watch?v=dlD3dRxJTaM)
-- [Shopify & Vuejs item counter](https://www.youtube.com/watch?v=gi-4KJMH-6w)
 - [talk io](https://www.youtube.com/watch?v=EId3phbwzns)
 - [emoji-compass](https://www.youtube.com/watch?v=oapgs4yOKjc)
 <!-- YOUTUBE:END -->
